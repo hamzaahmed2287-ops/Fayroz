@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-ivory: #FFF9F5;
+  --soft-pink: #F5DCE3;
+  --primary-pink: #D99AAA;
+  --deep-text: #59434B;
+  --champagne-gold: #D9BD91;
+}
+
+html,
+body {
+  background-color: var(--bg-ivory);
+  color: var(--deep-text);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background-color: #F5DCE3;
+  color: #59434B;
+}
+
+:focus-visible {
+  outline: 2px solid #D99AAA;
+  outline-offset: 4px;
+  border-radius: 9999px;
+}
